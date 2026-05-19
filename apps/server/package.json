@@ -1,7 +1,10 @@
 {
   "name": "@agent/server",
   "private": true,
+  "type": "module",
   "dependencies": {
+    "@agent/domain": "workspace:*",
+    "@prisma/client": "^6.0.0",
     "@nestjs/common": "^11.0.0",
     "@nestjs/core": "^11.0.0",
     "@nestjs/platform-express": "^11.0.0",
@@ -10,6 +13,8 @@
   },
   "devDependencies": {
     "@nestjs/cli": "^11.0.0",
+    "prisma": "^6.0.0",
+    "strip-literal": "^3.1.0",
     "typescript": "^5.8.3",
     "vitest": "^3.1.0"
   },

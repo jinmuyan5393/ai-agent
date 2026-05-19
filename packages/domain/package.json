@@ -1,0 +1,16 @@
+{
+  "name": "@agent/domain",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./risk-rules": "./src/risk-rules.ts",
+    "./scenarios": "./src/scenarios.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
