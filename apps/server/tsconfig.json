@@ -9,6 +9,8 @@
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
     "paths": {
+      "@agent/contracts": ["packages/contracts/src/index.ts"],
+      "@agent/contracts/*": ["packages/contracts/src/*"],
       "@agent/domain": ["packages/domain/src/index.ts"],
       "@agent/domain/*": ["packages/domain/src/*"]
     },

@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
+    "@agent/contracts": "workspace:*",
     "@agent/domain": "workspace:*",
     "@prisma/client": "^6.0.0",
     "@nestjs/common": "^11.0.0",

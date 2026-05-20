@@ -10,6 +10,9 @@ importers:
 
   apps/server:
     dependencies:
+      '@agent/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
       '@agent/domain':
         specifier: workspace:*
         version: link:../../packages/domain

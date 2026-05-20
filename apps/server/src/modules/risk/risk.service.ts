@@ -9,6 +9,7 @@ import {
 export interface RiskClassificationInput {
   scenario: Scenario;
   message: string;
+  knowledgeHitTypes?: string[];
 }
 
 export interface RiskClassificationResult {
