@@ -18,4 +18,12 @@ export class ChatService {
       parts: input.parts,
     });
   }
+
+  handleSupportMessage(input: ChatRequest): OrchestratorResult {
+    return this.orchestratorService.orchestrate({
+      actor: "support",
+      conversationId: input.conversationId,
+      parts: input.parts,
+    });
+  }
 }

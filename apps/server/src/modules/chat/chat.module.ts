@@ -8,5 +8,6 @@ import { ChatService } from "./chat.service";
   imports: [OrchestratorModule],
   controllers: [ChatController],
   providers: [ChatService],
+  exports: [ChatService],
 })
 export class ChatModule {}
